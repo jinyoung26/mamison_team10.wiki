@@ -1,5 +1,5 @@
 <h1><a hef="">Project</a></h1>
-<h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Project#team-10--%EA%B0%9C%EB%B0%9C%EC%B0%B810%EC%A1%B0"> 📅 Plan </a></h2>
+<h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Project"> 📅 Plan </a></h2>
 
 <h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mommyson"> 🍳 Mommyson </a></h2>
 <ul>
