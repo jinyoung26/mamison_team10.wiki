@@ -7,7 +7,7 @@
 <li><a href=""> 🔑 SignUp/SignIn </a></li>
 <li><a href=""> 🍙 Main </a></li>
 <li><a href=""> 🍤 Detail </a></li>
-<li><a href=""> 🍪 MYpage </a></li>
+<li><a href=""> 🍪 Mypage </a></li>
 </ul>
 
 <h2> 💻 Team10 </h2>
