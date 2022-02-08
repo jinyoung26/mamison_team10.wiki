@@ -8,8 +8,8 @@
 
 | NO. | 기능 | 요청방식 | url | request | response | 비고 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 첫 화면/인트로 | GET | / |  | intro.html |  |
-| 2 | 인트로에서 회원가입or로그인 넘어가기 버튼 | GET | /sign-up /sign-in |  |  |  |
+| 1 | 첫 화면 | GET | / |  | intro.html |  |
+| 2 | 회원가입/로그인 | GET | /sign-up /sign-in |  |  |  |
 | 3 | 회원가입 | POST | /sign-up | {’nickname’:nickname, ‘email’ : email, ’pw’ : pw, ’pw2’ : pw2, ’bio’:’bio} | user앱의 models.py형태로 db에 추가. 회원가입 성공시 /login로 이동 | bio 자기소개글 |
 | 4 | 회원가입 페이지 출력 | GET | /sign-up |  |  |  |
 | 5 | 로그인 | POST | /sign-in | {’nickname’ : nickname, ’pw’ : pw} | user_id user_profile_image |  |
