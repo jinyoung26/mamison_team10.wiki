@@ -1,4 +1,4 @@
-<h1>Project</h1>
+<h1>Team 10 Project</h1>
 <h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Project"> 📅 Plan </a></h2>
 
 <h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mommyson"> 🍳 Mommyson </a></h2>
