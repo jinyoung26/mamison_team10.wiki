@@ -1,5 +1,5 @@
 <h1>Team 10 Project</h1>
-<h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Project"> 📅 Plan </a></h2>
+<h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Project"> 📅 계획 </a></h2>
 
 <h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mommyson"> 🍳 Mommyson </a></h2>
 <h3> 페이지 소개 </h3>
@@ -13,6 +13,6 @@
 
 <h2> 💻 Team10 </h2>
 <ul>
-<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Contributor"> Contributor </a></li>
-<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> Team Rule </a></li>
+<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Contributor"> 팀원 소개 </a></li>
+<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> 팀 약속 </a></li>
 </ul>
