@@ -4,11 +4,11 @@
 <h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mommyson"> 🍳 Mommyson </a></h2>
 <h3> 페이지 소개 </h3>
 <ul>
-<li><a href=""> 🥗 인트로 페이지 </a></li>
-<li><a href=""> 🔑 회원가입/로그인 페이지 </a></li>
-<li><a href=""> 🍙 메인 페이지 </a></li>
-<li><a href=""> 🍤 상세 페이지 </a></li>
-<li><a href=""> 🍪 마이 페이지 </a></li>
+<li><a href=""> 인트로 페이지 </a></li>
+<li><a href=""> 회원가입/로그인 페이지 </a></li>
+<li><a href=""> 메인 페이지 </a></li>
+<li><a href=""> 상세 페이지 </a></li>
+<li><a href=""> 마이 페이지 </a></li>
 </ul>
 
 <h2> 💻 Team10 </h2>
