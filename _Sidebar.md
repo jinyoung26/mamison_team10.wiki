@@ -8,6 +8,7 @@
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Main_page"> 🍙 Main </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Detail_page"> 🍤 Detail </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mypage"> 🍪 Mypage </a></li>
+<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/시연-영상"> 🎞 Video </a></li>
 </ul>
 
 <h2> 💻 Team10 </h2>
