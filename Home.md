@@ -8,7 +8,7 @@
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/SignUp-SignIn_page"> 회원가입/로그인 페이지 </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Main_page"> 메인 페이지 </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Detail_page"> 상세 페이지 </a></li>
-<li><a href=""> 마이 페이지 </a></li>
+<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mypage"> 마이 페이지 </a></li>
 </ul>
 
 <h2> 💻 Team10 </h2>
