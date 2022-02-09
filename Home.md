@@ -9,8 +9,9 @@
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Main_page"> 메인 페이지 </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Detail_page"> 상세 페이지 </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mypage"> 마이 페이지 </a></li>
-<li><a href="https://www.youtube.com/watch?v=AZf0qXK1cyg"> 🎞 Video </a></li>
 </ul>
+
+<h2><a href="https://www.youtube.com/watch?v=AZf0qXK1cyg"> 🎞 Video </a></h2>
 
 <h2> 💻 Team10 </h2>
 <ul>
