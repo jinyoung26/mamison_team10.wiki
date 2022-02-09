@@ -12,7 +12,13 @@
 
 <h2> 💻 Team10 </h2>
 <ul>
-<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Contributor"> Contributor </a></li>
+<li> Contributor </li>
+
+- 곽주혁 (https://github.com/jh2277)
+- 구현정 (https://github.com/KooHyunJung)
+- 김현두 (https://github.com/Kimhyeondu)
+- 박진영 (https://github.com/jinyoung26)
+- 신동석 (https://github.com/dsshin99999)
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> Team Rule </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/KPT"> KPT </a></li>
 </ul>
