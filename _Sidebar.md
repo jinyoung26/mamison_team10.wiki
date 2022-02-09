@@ -19,6 +19,7 @@
 - 김현두 (https://github.com/Kimhyeondu)
 - 박진영 (https://github.com/jinyoung26)
 - 신동석 (https://github.com/dsshin99999)
+<br>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> Team Rule </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/KPT"> KPT </a></li>
 </ul>
