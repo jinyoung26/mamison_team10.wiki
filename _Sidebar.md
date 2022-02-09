@@ -14,4 +14,5 @@
 <ul>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Contributor"> Contributor </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> Team Rule </a></li>
+<li><a href=""> KPT </a></li>
 </ul>
