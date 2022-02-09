@@ -10,11 +10,11 @@
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mypage"> 🍪 Mypage </a></li>
 </ul>
 
-<h2><a href="https://www.youtube.com/watch?v=AZf0qXK1cyg"> 🎞 Video </a></h2>
-
 <h2> 💻 Team10 </h2>
 <ul>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Contributor"> Contributor </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> Team Rule </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/KPT"> KPT </a></li>
 </ul>
+
+<h3><a href="https://www.youtube.com/watch?v=AZf0qXK1cyg"> 🎞 시연영상 </a></h3>
