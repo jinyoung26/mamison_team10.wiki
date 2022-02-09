@@ -5,7 +5,7 @@
 <ul>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Intro_page"> 🥗 Intro </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/SignUp-SignIn_page"> 🔑 SignUp/SignIn </a></li>
-<li><a href=""> 🍙 Main </a></li>
+<li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Main_page"> 🍙 Main </a></li>
 <li><a href=""> 🍤 Detail </a></li>
 <li><a href=""> 🍪 Mypage </a></li>
 </ul>
