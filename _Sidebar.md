@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/jinyoung26/mamison_team10/wiki">Project</a></h1>
 <h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Project"> 📅 Plan </a></h2>
 
-<h2><a href="https://github.com/jinyoung26/mamison_team10/wiki/Mommyson"> 🍳 Mommyson </a></h2>
+<h2> 🍳 Mommyson </h2>
 <ul>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Intro_page"> 🥗 Intro </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/SignUp-SignIn_page"> 🔑 SignUp/SignIn </a></li>
