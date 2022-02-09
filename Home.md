@@ -27,7 +27,7 @@
 - 구현정 (https://github.com/KooHyunJung) : Back-end (회원가입, 로그인, 비밀번호 찾기 기능)
 - 김현두 (https://github.com/Kimhyeondu) : Back-end ()
 - 박진영 (https://github.com/jinyoung26) : Front-end (메인, 상세, 마이페이지 html/css)
-- 신동석 (https://github.com/dsshin99999) : AI(AWS DB 연동, 추천시스템, 크롤링)
+- 신동석 (https://github.com/dsshin99999) : AI (추천시스템, 크롤링)
 <br>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/Team-Rule"> 팀 약속 </a></li>
 <li><a href="https://github.com/jinyoung26/mamison_team10/wiki/KPT"> KPT </a></li>
